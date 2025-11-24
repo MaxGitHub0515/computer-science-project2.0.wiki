@@ -7,5 +7,3 @@
 * Tailwind CSS styling
 
 * Docker + Docker Compose support
-
-* ESLint + Prettier setup
